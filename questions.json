@@ -1,0 +1,52 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "What are the children using to paint?",
+    "options": [
+      "Pencils and pens",
+      "Chalk",
+      "Bright paints"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q2",
+    "question": "What are the children making?",
+    "options": [
+      "Pictures of toys",
+      "Pictures of trees and flowers",
+      "Pictures of books"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q3",
+    "question": "What is one girl wearing?",
+    "options": [
+      "A blue dress",
+      "A red shirt",
+      "A green jacket"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q4",
+    "question": "Who is walking through the grass?",
+    "options": [
+      "A student",
+      "A parent",
+      "A teacher"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q5",
+    "question": "How are the children feeling?",
+    "options": [
+      "Happy and creative",
+      "Adventurous and thrill",
+      "Bored and creative"
+    ],
+    "correct": 0
+  }
+]
